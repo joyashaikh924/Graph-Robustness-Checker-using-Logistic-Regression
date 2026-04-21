@@ -139,7 +139,7 @@ python starter_code/baseline.py
 * Keep team names unique
 * Ensure correct CSV format
 
----
+----
 
 ##  License
 
